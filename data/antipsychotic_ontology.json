@@ -1,0 +1,74 @@
+{
+    "antipsychotics": {
+        "Nozinan": {
+            "class": "Typical Antipsychotic",
+            "metabolic_risk_weight": 2.0,
+            "generic_name": "Levomepromazine"
+        },
+        "Risperidon": {
+            "class": "Atypical Antipsychotic",
+            "metabolic_risk_weight": 2.0,
+            "generic_name": "Risperidone"
+        },
+        "Olanzapine": {
+            "class": "Atypical Antipsychotic",
+            "metabolic_risk_weight": 3.0,
+            "generic_name": "Olanzapine"
+        },
+        "Abilify": {
+            "class": "Atypical Antipsychotic",
+            "metabolic_risk_weight": 1.0,
+            "generic_name": "Aripiprazole"
+        },
+        "Largactil": {
+            "class": "Typical Antipsychotic",
+            "metabolic_risk_weight": 2.0,
+            "generic_name": "Chlorpromazine"
+        },
+        "Haldol": {
+            "class": "Typical Antipsychotic",
+            "metabolic_risk_weight": 1.5,
+            "generic_name": "Haloperidol"
+        },
+        "Modicate[injectable]": {
+            "class": "Typical Antipsychotic",
+            "metabolic_risk_weight": 2.0,
+            "generic_name": "Fluphenazine decanoate"
+        },
+        "Solian": {
+            "class": "Atypical Antipsychotic",
+            "metabolic_risk_weight": 1.5,
+            "generic_name": "Amisulpride"
+        }
+    },
+    "comedications": {
+        "Tegretol": {
+            "class": "Mood Stabilizer",
+            "is_metabolic_flag": false,
+            "generic_name": "Carbamazepine"
+        },
+        "Gardinal": {
+            "class": "Anticonvulsant",
+            "is_metabolic_flag": false,
+            "generic_name": "Phenobarbital"
+        },
+        "Glucophage": {
+            "class": "Metabolic Comedication",
+            "is_metabolic_flag": true,
+            "generic_name": "Metformin"
+        },
+        "Coaprovel": {
+            "class": "Metabolic Comedication",
+            "is_metabolic_flag": true,
+            "generic_name": "Irbesartan/HCTZ"
+        }
+    },
+    "side_effect_categories": {
+        "0.0": "Microcytic Hypochromic Anemia & Moderate Thrombocytopenia",
+        "1.0": "Sedative Effect",
+        "2.0": "Dyskinesia / Extrapyramidal Symptoms",
+        "3.0": "Metabolic Disorder / Weight Gain",
+        "4.0": "Hemostasis / Coagulation Disorder",
+        "5.0": "Hepatic Impairment / Liver Dysfunction"
+    }
+}
