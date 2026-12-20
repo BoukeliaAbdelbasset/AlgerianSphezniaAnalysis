@@ -1,0 +1,4 @@
+Model_or_Dimension,Params_incl_5_Cutpoints,Spearman_SideEffects_rho,PointBiserial_CVD_r,Ordinal_McFadden_R2,Somers_Dxy,Ordinal_AIC,Nested_LRT_chi2_vs_Joint,Nested_LRT_p
+PC1 + PC2 (Continuous Ordinal),7,0.352,0.304,0.0776,0.382,448.62,0.98,0.612
+Exploratory k=3 Partitions (2 dummies),7,,,0.0512,0.282,461.09,13.45,0.0012
+Joint (PC1 + PC2 + k=3 Partitions),9,,,0.0797,0.387,451.63,0.0,1.0

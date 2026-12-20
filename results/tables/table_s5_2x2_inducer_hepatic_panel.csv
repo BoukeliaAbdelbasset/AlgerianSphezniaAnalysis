@@ -1,0 +1,5 @@
+Enzyme_Inducer,Hepatic_Domain,n,Alcohol_n_pct,Hepatic_Disease_n_pct,GGT_Median_IQR,GGT_Mean_Max,ALT_Median_Max,AST_Median_Max,TBil_Median_Max,ALT_ge_120_Lab3xULN_n,ALT_ge_AASLD_3xULN_n
+No,No,106,27 (25.5%),17 (16.0%),36.0 [21.0-44.0],35.2 (max 134),14.0 (max 116),23.0 (max 129),9.0 (max 17),0,1
+No,Yes (Score 5),11,4 (36.4%),2 (18.2%),67.0 [60.5-73.5],83.2 (max 257),23.0 (max 90),21.0 (max 85),8.0 (max 12),0,0
+Yes (CBZ/PB),No,66,19 (28.8%),4 (6.1%),33.0 [19.5-42.8],32.7 (max 76),16.5 (max 74),20.5 (max 70),8.5 (max 19),0,0
+Yes (CBZ/PB),Yes (Score 5),17,6 (35.3%),6 (35.3%),56.0 [51.0-65.0],61.0 (max 97),20.0 (max 64),27.0 (max 82),9.0 (max 14),0,0

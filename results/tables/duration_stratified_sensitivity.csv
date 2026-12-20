@@ -1,0 +1,4 @@
+Illness_Stage,N_Stage,Inflammatory_n_pct,Dysglycemic_n_pct,Dyslipidemic_n_pct,Inflam_SideEffect_Mean,Dysglyc_SideEffect_Mean,Dyslip_SideEffect_Mean,KW_H_SideEffect,KW_P_SideEffect
+Early (<=5 y),57,19 (33.3%),11 (19.3%),27 (47.4%),3.47,1.73,2.22,12.31,0.0021
+Intermediate (6-15 y),51,13 (25.5%),14 (27.5%),24 (47.1%),2.77,1.93,1.96,4.5,0.1056
+Chronic (>15 y),92,31 (33.7%),27 (29.3%),34 (37.0%),3.03,2.3,2.18,7.13,0.0283

@@ -1,0 +1,9 @@
+Scope,eGFR_Stage,Patients_n,Metformin_n,Irbesartan_HCTZ_n,Solian_Amisulpride_n,Carbamazepine_n
+Full Cohort (n=200),<30 (CKD G4-5),4,1,2,1,0
+Full Cohort (n=200),30-44 (CKD G3b),9,1,4,1,6
+Full Cohort (n=200),45-59 (CKD G3a),24,3,7,1,8
+Full Cohort (n=200),>=60 (G1-2),163,24,25,14,65
+Dysglycemic-Anemic (n=52),<30 (CKD G4-5),2,0,1,0,0
+Dysglycemic-Anemic (n=52),30-44 (CKD G3b),4,0,3,0,4
+Dysglycemic-Anemic (n=52),45-59 (CKD G3a),11,3,4,1,4
+Dysglycemic-Anemic (n=52),>=60 (G1-2),35,12,7,1,16

@@ -1,0 +1,4 @@
+Partition,n,Hemoglobin_gL_Mean_SD,Hematocrit_pct_Mean_SD,MCHC_gdL_Mean_SD,eGFR_Median_IQR,eGFR_lt_60_n_pct,Exact_4Way_Overlap_n
+Dysglycemic-Anemic,52,111.8 ± 17.7,33.8 ± 5.2,33.2 ± 3.1,80.0 [53.1-110.1],17 (32.7%),3
+Inflammatory-Cardiometabolic,63,126.6 ± 17.2,37.8 ± 5.2,33.8 ± 4.8,98.4 [70.1-119.0],10 (15.9%),3
+Relatively Preserved / Low-Inflammatory,85,134.4 ± 14.5,40.1 ± 3.3,33.5 ± 2.2,97.0 [71.2-117.8],10 (11.8%),0

@@ -1,0 +1,103 @@
+{
+    "metadata": {
+        "version": "2.0.0",
+        "description": "Complete drug-to-class-to-metabolic-risk-weight ontology for the Algerian schizophrenia cohort (Frantz Fanon Hospital, Blida).",
+        "weight_scale": "1.0 = low metabolic risk, 1.5 = low-to-moderate, 2.0 = moderate, 3.0 = high metabolic risk",
+        "references": [
+            "Correll CU, Detraux J, De Lepeleire J, De Hert M. World Psychiatry. 2015;14(2):119-136.",
+            "Pillinger T, McCutcheon RA, Vano L, et al. Lancet Psychiatry. 2020;7(1):64-77."
+        ]
+    },
+    "antipsychotics": {
+        "Nozinan": {
+            "generic_name": "Levomepromazine",
+            "class": "Typical Antipsychotic (Phenothiazine)",
+            "metabolic_risk_weight": 2.0,
+            "cyp_interaction": "CYP2D6 inhibitor; sedative/anticholinergic"
+        },
+        "Risperidon": {
+            "generic_name": "Risperidone",
+            "class": "Atypical Antipsychotic",
+            "metabolic_risk_weight": 2.0,
+            "cyp_interaction": "CYP2D6/CYP3A4 substrate"
+        },
+        "Olanzapine": {
+            "generic_name": "Olanzapine",
+            "class": "Atypical Antipsychotic",
+            "metabolic_risk_weight": 3.0,
+            "cyp_interaction": "CYP1A2 substrate (induced by smoking)"
+        },
+        "Abilify": {
+            "generic_name": "Aripiprazole",
+            "class": "Atypical Antipsychotic",
+            "metabolic_risk_weight": 1.0,
+            "cyp_interaction": "CYP2D6/CYP3A4 substrate"
+        },
+        "Largactil": {
+            "generic_name": "Chlorpromazine",
+            "class": "Typical Antipsychotic (Phenothiazine)",
+            "metabolic_risk_weight": 2.0,
+            "cyp_interaction": "CYP2D6 substrate/inhibitor"
+        },
+        "Haldol": {
+            "generic_name": "Haloperidol",
+            "class": "Typical Antipsychotic (Butyrophenone)",
+            "metabolic_risk_weight": 1.5,
+            "cyp_interaction": "CYP3A4/CYP2D6 substrate"
+        },
+        "Modicate[injectable]": {
+            "generic_name": "Fluphenazine decanoate",
+            "class": "Typical Antipsychotic (Depot Phenothiazine)",
+            "metabolic_risk_weight": 2.0,
+            "cyp_interaction": "CYP2D6 substrate"
+        },
+        "Solian": {
+            "generic_name": "Amisulpride",
+            "class": "Atypical Antipsychotic (Benzamide)",
+            "metabolic_risk_weight": 1.5,
+            "cyp_interaction": "Renally excreted; minimal CYP metabolism"
+        }
+    },
+    "comedications": {
+        "Tegretol": {
+            "generic_name": "Carbamazepine",
+            "class": "Mood Stabilizer / Anticonvulsant",
+            "is_metabolic_flag": false,
+            "is_cyp3a4_inducer": true,
+            "metabolic_risk_weight": 0.0,
+            "cyp_interaction": "Potent CYP3A4 and CYP1A2 inducer; hepatotoxic/hematologic risk"
+        },
+        "Gardinal": {
+            "generic_name": "Phenobarbital",
+            "class": "Anticonvulsant (Barbiturate)",
+            "is_metabolic_flag": false,
+            "is_cyp3a4_inducer": true,
+            "metabolic_risk_weight": 0.0,
+            "cyp_interaction": "Potent CYP3A4/CYP2C inducer; GGT elevation"
+        },
+        "Glucophage": {
+            "generic_name": "Metformin",
+            "class": "Metabolic Comedication (Antidiabetic)",
+            "is_metabolic_flag": true,
+            "is_cyp3a4_inducer": false,
+            "metabolic_risk_weight": 0.0,
+            "cyp_interaction": "Prescribed for established dysglycemia/diabetes"
+        },
+        "Coaprovel": {
+            "generic_name": "Irbesartan / Hydrochlorothiazide",
+            "class": "Metabolic Comedication (Antihypertensive)",
+            "is_metabolic_flag": true,
+            "is_cyp3a4_inducer": false,
+            "metabolic_risk_weight": 0.0,
+            "cyp_interaction": "Prescribed for established hypertension"
+        }
+    },
+    "side_effect_categories": {
+        "0": "Microcytic hypochromic anemia & moderate thrombocytopenia",
+        "1": "Sedative effect",
+        "2": "Dyskinesia / extrapyramidal symptoms",
+        "3": "Metabolic disorder / weight gain",
+        "4": "Hemostasis / coagulation disorder",
+        "5": "Hepatic impairment / liver dysfunction"
+    }
+}

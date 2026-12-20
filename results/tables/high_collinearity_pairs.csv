@@ -1,0 +1,5 @@
+Feature_1,Feature_2,Pearson_r
+CRP,ESR,0.891
+LDL,Total_Cholesterol,0.965
+Hemoglobin,Hematocrit,0.793
+Urea,Creatinine_mgL,0.76

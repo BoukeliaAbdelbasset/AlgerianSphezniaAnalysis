@@ -1,0 +1,145 @@
+{
+  "pipeline_version": "2.5",
+  "timestamp_utc": "2026-12-20T09:27:45.949598+00:00",
+  "random_seed": 42,
+  "python_version": "3.11.2",
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.2"
+  },
+  "input_sha256": {
+    "patients_dataset.csv": "a74e9a16aa408395e2bb857f959041f0d9a423e7ad0582b006dec26db57984c8",
+    "controls_dataset.csv": "133aa0c0234c4aef7888e2acd84d83d84ab7c3924fc1fd27b1219a9ed0a2c5cd",
+    "antipsychotic_ontology.json": "caf5422756cd2ded4b27d0f2d3f40cb270b898b07ab29688cba19107d0af71e0"
+  },
+  "key_metrics": {
+    "qc_log": {
+      "patient_platelet_outliers_n": 1,
+      "patient_platelet_outlier_codes": [
+        76
+      ],
+      "patient_missing_before_imputation": {},
+      "control_hb_outliers_n": 6,
+      "control_hct_outliers_n": 4
+    },
+    "partition_counts": {
+      "Relatively Preserved / Low-Inflammatory": 85,
+      "Inflammatory-Cardiometabolic": 63,
+      "Dysglycemic-Anemic": 52
+    },
+    "stability": {
+      "n_bootstraps": 500,
+      "mean_ari": 0.533,
+      "sd_ari": 0.16,
+      "median_ari": 0.531,
+      "iqr_low": 0.403,
+      "iqr_high": 0.647,
+      "ci_lower": 0.264,
+      "ci_upper": 0.849,
+      "mean_jaccard": 0.669,
+      "ward_ari": 0.575
+    },
+    "ambi_diagnostics": {
+      "mds_cronbach_alpha": 0.642,
+      "ambi_r_cronbach_alpha": 0.542,
+      "spearman_ambi_r_vs_equal5": 0.908,
+      "spearman_ambi_r_vs_meanAP": 0.73
+    },
+    "ml_primary_gb_auc": 0.902,
+    "ml_primary_gb_sd": 0.039,
+    "ml_primary_lr_auc": 0.865,
+    "ml_primary_lr_sd": 0.055,
+    "ml_raw_platelets_gb_auc": 0.902,
+    "ml_no_hepatic_gb_auc": 0.69,
+    "ml_no_ggt_gb_auc": 0.749,
+    "ml_no_ggt_lr_auc": 0.756,
+    "ml_no_liver_gb_auc": 0.725,
+    "ml_no_liver_lr_auc": 0.734,
+    "ordinal_model1_fit": {
+      "log_likelihood": -231.96,
+      "null_log_likelihood": -235.59,
+      "mcfadden_r2": 0.015,
+      "aic": 485.92,
+      "n_params": 11
+    },
+    "ordinal_model2_fit": {
+      "log_likelihood": -201.17,
+      "null_log_likelihood": -235.59,
+      "mcfadden_r2": 0.146,
+      "aic": 432.35,
+      "n_params": 15
+    },
+    "ordinal_lr_test": {
+      "chi2": 61.58,
+      "df": 4,
+      "p": 1.3501422202466529e-12
+    },
+    "proportional_odds_test": {
+      "chi2": 66.12,
+      "df": 10,
+      "p": 0.0
+    },
+    "exploratory_mediation": {
+      "path_a_AP_to_MDS": 0.02,
+      "path_a_p": 0.7753,
+      "path_b_MDS_to_SE": 0.116,
+      "direct_effect_c_prime": 0.098,
+      "total_effect_c": 0.1,
+      "total_effect_p": 0.1588,
+      "indirect_effect_ab": 0.0024,
+      "boot_mean_ab": 0.0027,
+      "ci_lower": -0.0171,
+      "ci_upper": 0.0267,
+      "n_bootstraps": 3000
+    },
+    "figure3_top8_biomarkers": [
+      "CRP",
+      "ESR",
+      "Triglycerides",
+      "TG_HDL_Ratio",
+      "Uric_Acid",
+      "Hematocrit",
+      "Hemoglobin",
+      "HDL"
+    ],
+    "collinearity_pruned_14lab_ari": 0.406,
+    "model2_max_vif": 2.16,
+    "advanced_sensitivity_v2_5": {
+      "pc1_side_effects_rho": 0.352,
+      "pc1_side_effects_p": 3.1608727207025855e-07,
+      "pc1_cvd_r": 0.304,
+      "pc1_cvd_p": 1.1768174061594416e-05,
+      "ordinal_pc1_pc2_mcfadden_r2": 0.0776,
+      "ordinal_pc1_pc2_somers_dxy": 0.382,
+      "ordinal_pc1_pc2_aic": 448.62,
+      "ordinal_k3_mcfadden_r2": 0.0512,
+      "ordinal_k3_somers_dxy": 0.282,
+      "ordinal_k3_aic": 461.09,
+      "lrt_pc_over_k3_chi2": 13.45,
+      "lrt_pc_over_k3_p": 0.0012,
+      "lrt_k3_over_pc_chi2": 0.98,
+      "lrt_k3_over_pc_p": 0.612,
+      "crp_pooled_e_point": 5.06,
+      "crp_pooled_e_ci_low": 4.06,
+      "creatinine_pooled_e_point": 3.98,
+      "creatinine_pooled_e_ci_low": 3.18,
+      "glucose_pooled_e_point": 3.12,
+      "glucose_pooled_e_ci_low": 2.54,
+      "ggt_pooled_e_point": 1.96,
+      "ggt_pooled_e_ci_low": 1.49,
+      "ordinal_m2_reclass_mcfadden_r2": 0.1727,
+      "ordinal_m2_excl_mcfadden_r2": 0.1815,
+      "ctcae_grade3_thromb_n": 3,
+      "ctcae_grade2_thromb_n": 8,
+      "non_cbz_grade3_leukopenia_n": 4,
+      "grade3_anemia_n": 3,
+      "egfr_lt60_full_n": 37,
+      "egfr_lt30_full_n": 4,
+      "egfr_lt30_metformin_n": 1,
+      "solian_lt60_n": 3,
+      "dup_cbc_excl_n": 186,
+      "egfr30_excl_n": 196
+    }
+  }
+}

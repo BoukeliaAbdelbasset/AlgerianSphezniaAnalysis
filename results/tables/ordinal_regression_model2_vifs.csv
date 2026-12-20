@@ -1,0 +1,11 @@
+Predictor,VIF
+AP_Load_Sum,1.84
+Polypharmacy_Count,2.16
+Carbamazepine_Flag,1.73
+Age_of_Pathology_Onset,1.16
+Duration_of_Illness_Years,1.16
+Sex_Female,1.24
+log_CRP,1.27
+log_GGT,1.15
+Platelets_clean,1.22
+log_Creatinine,1.08
